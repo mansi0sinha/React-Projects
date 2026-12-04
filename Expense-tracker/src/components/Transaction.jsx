@@ -7,7 +7,7 @@ const Transaction = ({ transactions, onDelete, onEdit }) => {
         { transaction.amount }
         { transaction.type }
         <button onClick={() => onDelete( transaction.id )}>Delete</button>
-        <button onClick={() => onEdit( transaction.id )}>Edit</button>
+        <button onClick={() => onEdit( transaction.id  )}>Edit</button>
       </p>))}
     </div>
   )
