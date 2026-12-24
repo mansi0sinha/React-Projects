@@ -1,3 +1,4 @@
+import React from 'react'
 import { useState } from 'react'
 import './App.css'
 
@@ -9,11 +10,11 @@ function App() {
 
   const handleNumber = (num) => {
     if (startNewNumber) {
-      setDisplay( num )
+      setDisplay(num)
       setStartNewNumber(false)
     }
-    else if (display ===   "0") {
-      setDisplay( num )
+    else if (display === "0") {
+      setDisplay(num)
     }
     else {
       setDisplay(display + num)
@@ -114,6 +115,7 @@ function App() {
     setStartNewNumber(true)
   }
 
+
   return (
     <div>
       <h1>Calculator</h1>
@@ -149,8 +151,8 @@ function App() {
       <button onClick={handlePow}>^</button>
 
       <button onClick={handleEqual}>=</button>
+      
     </div>
   )
 }
 
-export default App
