@@ -12,7 +12,8 @@ function App() {
   const [transactionAmount, setTransactionAmount] = useState("")
   const [transactionType, setTransactionType] = useState("expense")
   const [editingId, setEditingId] = useState(null)
-  const handleEdit = (id) => {
+  const handleEdit = (id) =>
+    gi {
     const transactionEdit = transactions.find((transaction) => transaction.id === id)
     setEditingId(transactionEdit.id)
     setTransactionTitle(transactionEdit.title)
