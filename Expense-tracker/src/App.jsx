@@ -19,7 +19,8 @@ function App() {
     setTransactionAmount(String(transactionEdit.amount))
     setTransactionType(transactionEdit.type)
   }
-  const handleDelete = (id) => {
+  const handleDelete = (id) => { 
+    
     const transactionDelete = transactions.find((transaction) => transaction.id === id)
     if (!transactionDelete) return
     if (transactionDelete.type === "income") {
